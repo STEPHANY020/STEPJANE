@@ -1,0 +1,430 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STEP YANE BEAUTY</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<!-- PANTALLA DE BIENVENIDA -->
+<div id="bienvenida" class="bienvenida">
+    <div class="bienvenida-card">
+        <h1>STEP YANE</h1>
+        <p class="submarca">BEAUTY STORE</p>
+        <h2>Bienvenida a tu mundo de belleza ♡</h2>
+        <p>Descubre productos que resaltan tu esencia.</p>
+
+        <button onclick="entrarCliente()">
+            Soy cliente
+        </button>
+
+        <button class="btn-secundario" onclick="mostrarAccesoAdmin()">
+            Soy administrador
+        </button>
+
+        <div id="accesoAdmin" class="oculto">
+            <h3>Acceso privado</h3>
+            <input
+                type="password"
+                id="codigoAdmin"
+                placeholder="Ingresa tu código"
+            >
+            <button onclick="validarAdmin()">
+                Ingresar
+            </button>
+            <p id="errorCodigo"></p>
+        </div>
+    </div>
+</div>
+
+<!-- ENCABEZADO -->
+<header>
+    <div class="logo">
+        STEP YANE
+        <small>BEAUTY STORE</small>
+    </div>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#combos">Combos</a>
+        <a href="#busqueda">Búsqueda</a>
+        <a href="#pagos">Formas de pago</a>
+        <a href="#redes">Redes sociales</a>
+    </nav>
+
+    <button class="btn-carrito" onclick="irCarrito()">
+        🛒 <span id="contadorCarrito">0</span>
+    </button>
+</header>
+
+<!-- INICIO -->
+<section id="inicio" class="hero">
+    <div class="hero-texto">
+        <span>DESCUBRE TU BELLEZA</span>
+        <h1>Tu belleza,<br>
+            <em>tu propia esencia.</em>
+        </h1>
+
+        <p>
+            Cada detalle cuenta, cada color expresa una emoción
+            y cada producto te permite brillar a tu manera.
+        </p>
+
+        <a href="#productos" class="boton">
+            DESCUBRIR PRODUCTOS
+        </a>
+    </div>
+
+    <div class="collage" id="collage">
+        <div class="collage-item">💄</div>
+        <div class="collage-item">🌸</div>
+        <div class="collage-item">💋</div>
+        <div class="collage-item">✨</div>
+    </div>
+</section>
+
+<!-- PRODUCTOS -->
+<section id="productos" class="seccion">
+    <h2>Nuestros productos</h2>
+    <p>Encuentra tus favoritos de STEP YANE.</p>
+
+    <div id="busqueda">
+        <input
+            type="text"
+            id="buscarProducto"
+            placeholder="Buscar bases, labiales, gloss..."
+            oninput="mostrarProductos()"
+        >
+    </div>
+
+    <div id="categorias" class="categorias"></div>
+
+    <div class="tienda">
+        <div id="listaProductos" class="productos-grid"></div>
+
+        <!-- CARRITO LATERAL -->
+        <aside id="carrito" class="carrito">
+            <h2>Tu lista bonita ♡</h2>
+            <p>Estamos preparando una selección para ti.</p>
+
+            <div id="productosCarrito">
+                <p>Tu lista está esperando por ti ✨</p>
+            </div>
+
+            <h3>
+                Total:
+                <span id="totalCarrito">$0.00</span>
+            </h3>
+
+            <button onclick="abrirPedido()">
+                Crear mi pedido
+            </button>
+
+            <button class="btn-secundario" onclick="vaciarCarrito()">
+                Vaciar lista
+            </button>
+        </aside>
+    </div>
+</section>
+
+<!-- COMBOS -->
+<section id="combos" class="seccion combos">
+    <h2>Combos STEP YANE</h2>
+    <p>Elige la combinación perfecta para ti.</p>
+
+    <div class="combos-grid">
+
+        <div class="combo-card">
+            <h3>BÁSICO</h3>
+            <h2>$5.00</h2>
+            <p>Máximo 5 productos</p>
+            <button onclick="seleccionarCombo('Basico',5,5)">
+                Elegir
+            </button>
+        </div>
+
+        <div class="combo-card destacado">
+            <h3>PLUS</h3>
+            <h2>$9.30</h2>
+            <p>Máximo 8 productos</p>
+            <button onclick="seleccionarCombo('Plus',8,9.30)">
+                Elegir
+            </button>
+        </div>
+
+        <div class="combo-card">
+            <h3>PREMIUM</h3>
+            <h2>$15.25</h2>
+            <p>Máximo 12 productos</p>
+            <button onclick="seleccionarCombo('Premium',12,15.25)">
+                Elegir
+            </button>
+        </div>
+
+        <div class="combo-card">
+            <h3>PERSONAL</h3>
+            <h2>A tu gusto</h2>
+            <p>Sin límite de productos</p>
+            <button onclick="seleccionarCombo('Personal',Infinity,0)">
+                Crear mi lista
+            </button>
+        </div>
+
+    </div>
+
+    <p id="mensajeCombo"></p>
+</section>
+
+<!-- FORMAS DE PAGO -->
+<section id="pagos" class="seccion">
+    <h2>Formas de pago</h2>
+    <div class="informacion-pago">
+        <h3>Transferencia bancaria</h3>
+        <p>Recomendamos realizar tu pago mediante transferencia.</p>
+        <p>Los datos bancarios serán confirmados por la tienda.</p>
+        <h3>Comprobante de pago</h3>
+        <p>Contacta con STEP YANE para confirmar tu pedido.</p>
+    </div>
+</section>
+
+<!-- REDES -->
+<section id="redes" class="seccion">
+    <h2>Conecta con STEP YANE</h2>
+    <p>Síguenos y descubre nuestras novedades.</p>
+    <div class="redes">
+        Instagram · TikTok · WhatsApp
+    </div>
+</section>
+
+<!-- FORMULARIO DE PEDIDO -->
+<div id="modalPedido" class="modal oculto">
+    <div class="modal-contenido">
+        <button class="cerrar" onclick="cerrarPedido()">×</button>
+
+        <h2>Completa tu pedido ♡</h2>
+
+        <form id="formPedido" onsubmit="enviarPedido(event)">
+
+            <label>Nombre completo</label>
+            <input name="nombre" required>
+
+            <label>Correo electrónico</label>
+            <input type="email" name="correo" required>
+
+            <label>Número de teléfono</label>
+            <input name="telefono" required>
+
+            <label>Sector de entrega</label>
+            <select name="sector" required>
+                <option value="">Seleccionar</option>
+                <option>Norte</option>
+                <option>Centro</option>
+                <option>Sur</option>
+                <option>Vía a la Costa</option>
+                <option>Otro</option>
+            </select>
+
+            <label>Dirección exacta</label>
+            <input name="direccion" required>
+
+            <label>Forma de pago</label>
+            <select name="pago" required>
+                <option value="Transferencia bancaria">
+                    Transferencia bancaria
+                </option>
+            </select>
+
+            <label>Observaciones</label>
+            <textarea name="observaciones"></textarea>
+
+            <button type="submit">
+                Enviar pedido
+            </button>
+
+        </form>
+    </div>
+</div>
+
+<footer>
+    <h2>STEP YANE</h2>
+    <p>Tu belleza, tu propia esencia.</p>
+    <p>stephanyortizcantos68@gmail.com</p>
+</footer>
+
+<script src="../assets/js/clientes.js"></script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administración STEP YANE</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        STEP YANE
+        <small>ADMINISTRACIÓN</small>
+    </div>
+
+    <a href="../cliente/index.html">Volver a la tienda</a>
+</header>
+
+<main class="admin-contenedor">
+
+    <section id="loginAdmin" class="admin-login">
+        <h1>Panel privado</h1>
+        <p>Bienvenida a la administración de STEP YANE.</p>
+
+        <form onsubmit="iniciarSesionAdmin(event)">
+
+            <label>Nombre</label>
+            <input type="text" id="nombreAdmin" required>
+
+            <label>Correo electrónico</label>
+            <input type="email" id="correoAdmin" required>
+
+            <button type="submit">Ingresar al panel</button>
+
+        </form>
+    </section>
+
+    <section id="panelAdmin" class="oculto">
+
+        <h1>Administrar STEP YANE ♡</h1>
+        <p>Controla tus productos y tu catálogo.</p>
+
+        <div class="admin-estadisticas">
+            <div>
+                <h2 id="totalProductos">0</h2>
+                <p>Productos</p>
+            </div>
+
+            <div>
+                <h2 id="disponibles">0</h2>
+                <p>Disponibles</p>
+            </div>
+
+            <div>
+                <h2 id="agotados">0</h2>
+                <p>Agotados</p>
+            </div>
+        </div>
+
+        <div class="admin-botones">
+            <button onclick="nuevoProducto()">
+                + Agregar producto
+            </button>
+
+            <button onclick="exportarCatalogo()">
+                Exportar catálogo
+            </button>
+
+            <button onclick="abrirCambioCodigo()">
+                Cambiar código privado
+            </button>
+
+            <button onclick="cerrarSesionAdmin()">
+                Cerrar sesión
+            </button>
+        </div>
+
+        <h2>Mi catálogo</h2>
+
+        <input
+            type="text"
+            id="buscarAdmin"
+            placeholder="Buscar producto..."
+            oninput="mostrarCatalogoAdmin()"
+        >
+
+        <div id="tablaProductos"></div>
+
+    </section>
+
+</main>
+
+<!-- FORMULARIO DE PRODUCTOS -->
+<div id="modalProducto" class="modal oculto">
+    <div class="modal-contenido">
+
+        <button class="cerrar" onclick="cerrarProducto()">×</button>
+
+        <h2 id="tituloFormulario">Agregar producto</h2>
+
+        <form id="formProducto" onsubmit="guardarProducto(event)">
+
+            <input type="hidden" id="productoId">
+
+            <label>Nombre del producto</label>
+            <input id="nombreProducto" required>
+
+            <label>Precio</label>
+            <input id="precioProducto" type="number" min="0" step="0.01" required>
+
+            <label>Categoría</label>
+            <select id="categoriaProducto">
+                <option>Faciales</option>
+                <option>Labiales</option>
+                <option>Ojos y cejas</option>
+                <option>Corporales</option>
+                <option>Capilares</option>
+                <option>Pestañas</option>
+            </select>
+
+            <label>Beneficios</label>
+            <textarea id="beneficioProducto"></textarea>
+
+            <label>Imagen del producto</label>
+            <input type="file" id="imagenProducto" accept="image/*">
+
+            <label>Disponibilidad</label>
+            <select id="stockProducto">
+                <option value="1">Disponible</option>
+                <option value="0">Agotado</option>
+            </select>
+
+            <button type="submit">Guardar producto</button>
+
+        </form>
+    </div>
+</div>
+
+<!-- CAMBIAR CÓDIGO -->
+<div id="modalCodigo" class="modal oculto">
+    <div class="modal-contenido">
+
+        <button class="cerrar" onclick="cerrarCambioCodigo()">×</button>
+
+        <h2>Cambiar código privado</h2>
+
+        <form onsubmit="cambiarCodigo(event)">
+
+            <label>Código actual</label>
+            <input type="password" id="codigoActual" required>
+
+            <label>Nuevo código</label>
+            <input type="password" id="nuevoCodigo" minlength="5" required>
+
+            <label>Confirmar nuevo código</label>
+            <input type="password" id="confirmarCodigo" minlength="5" required>
+
+            <button type="submit">Guardar nuevo código</button>
+
+        </form>
+    </div>
+</div>
+
+<script src="../assets/js/administrador.js"></script>
+
+</body>
+</html>

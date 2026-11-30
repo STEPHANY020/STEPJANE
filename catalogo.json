@@ -1,0 +1,309 @@
+
+[
+  {
+    "id": 1,
+    "nombre": "Base en polvo / Polvo compacto",
+    "precio": 1.00,
+    "categoria": "Faciales",
+    "beneficio": "Ayuda a conseguir un acabado uniforme.",
+    "imagen": "../assets/productos/producto-01.png",
+    "stock": 1
+  },
+  {
+    "id": 2,
+    "nombre": "Base líquida",
+    "precio": 2.00,
+    "categoria": "Faciales",
+    "beneficio": "Complementa tu maquillaje diario.",
+    "imagen": "../assets/productos/producto-02.png",
+    "stock": 1
+  },
+  {
+    "id": 3,
+    "nombre": "Base líquida",
+    "precio": 1.50,
+    "categoria": "Faciales",
+    "beneficio": "Para completar tu look.",
+    "imagen": "../assets/productos/producto-03.png",
+    "stock": 1
+  },
+  {
+    "id": 4,
+    "nombre": "Base líquida",
+    "precio": 1.50,
+    "categoria": "Faciales",
+    "beneficio": "Un básico para tu maquillaje.",
+    "imagen": "../assets/productos/producto-04.png",
+    "stock": 1
+  },
+  {
+    "id": 5,
+    "nombre": "Base líquida",
+    "precio": 4.00,
+    "categoria": "Faciales",
+    "beneficio": "Ideal para complementar tu maquillaje.",
+    "imagen": "../assets/productos/producto-05.png",
+    "stock": 1
+  },
+  {
+    "id": 6,
+    "nombre": "Base líquida",
+    "precio": 5.00,
+    "categoria": "Faciales",
+    "beneficio": "Un producto esencial para tu rutina.",
+    "imagen": "../assets/productos/producto-06.png",
+    "stock": 1
+  },
+  {
+    "id": 7,
+    "nombre": "Base líquida",
+    "precio": 1.00,
+    "categoria": "Faciales",
+    "beneficio": "Para un maquillaje especial.",
+    "imagen": "../assets/productos/producto-07.png",
+    "stock": 1
+  },
+  {
+    "id": 8,
+    "nombre": "Base líquida",
+    "precio": 2.50,
+    "categoria": "Faciales",
+    "beneficio": "Un básico para tu colección.",
+    "imagen": "../assets/productos/producto-08.png",
+    "stock": 1
+  },
+  {
+    "id": 9,
+    "nombre": "Lip Gloss Matte",
+    "precio": 2.00,
+    "categoria": "Labiales",
+    "beneficio": "Color para resaltar tus labios.",
+    "imagen": "../assets/productos/producto-09.png",
+    "stock": 1
+  },
+  {
+    "id": 10,
+    "nombre": "Lip Gloss Mousse",
+    "precio": 1.50,
+    "categoria": "Labiales",
+    "beneficio": "Un toque especial para tus labios.",
+    "imagen": "../assets/productos/producto-10.png",
+    "stock": 1
+  },
+  {
+    "id": 11,
+    "nombre": "Lip Gloss Matte",
+    "precio": 2.00,
+    "categoria": "Labiales",
+    "beneficio": "Acabado mate para tu look.",
+    "imagen": "../assets/productos/producto-11.png",
+    "stock": 1
+  },
+  {
+    "id": 12,
+    "nombre": "Lip Gloss Matte",
+    "precio": 2.00,
+    "categoria": "Labiales",
+    "beneficio": "Un favorito para tus labios.",
+    "imagen": "../assets/productos/producto-12.png",
+    "stock": 1
+  },
+  {
+    "id": 13,
+    "nombre": "Lip Gloss",
+    "precio": 1.25,
+    "categoria": "Labiales",
+    "beneficio": "Aporta brillo a tus labios.",
+    "imagen": "../assets/productos/producto-13.png",
+    "stock": 1
+  },
+  {
+    "id": 14,
+    "nombre": "Lip Gloss",
+    "precio": 1.75,
+    "categoria": "Labiales",
+    "beneficio": "Para un acabado luminoso.",
+    "imagen": "../assets/productos/producto-14.png",
+    "stock": 1
+  },
+  {
+    "id": 15,
+    "nombre": "Lip Gloss Mate",
+    "precio": 1.75,
+    "categoria": "Labiales",
+    "beneficio": "Color y estilo para tus labios.",
+    "imagen": "../assets/productos/producto-15.png",
+    "stock": 1
+  },
+  {
+    "id": 16,
+    "nombre": "Lip Gloss Duck Plump",
+    "precio": 0.80,
+    "categoria": "Labiales",
+    "beneficio": "Un detalle para completar tu look.",
+    "imagen": "../assets/productos/producto-16.png",
+    "stock": 1
+  },
+  {
+    "id": 17,
+    "nombre": "Lip Gloss Honey",
+    "precio": 2.00,
+    "categoria": "Labiales",
+    "beneficio": "Un toque dulce de brillo.",
+    "imagen": "../assets/productos/producto-17.png",
+    "stock": 1
+  },
+  {
+    "id": 18,
+    "nombre": "Lip Gloss Shine SAS",
+    "precio": 1.00,
+    "categoria": "Labiales",
+    "beneficio": "Brillo para destacar tus labios.",
+    "imagen": "../assets/productos/producto-18.png",
+    "stock": 1
+  },
+  {
+    "id": 19,
+    "nombre": "Crema para manos + Bálsamo labial",
+    "precio": 2.50,
+    "categoria": "Corporales",
+    "beneficio": "Dos detalles para tu cuidado personal.",
+    "imagen": "../assets/productos/producto-19.png",
+    "stock": 1
+  },
+  {
+    "id": 20,
+    "nombre": "Blush en crema mágico",
+    "precio": 0.50,
+    "categoria": "Faciales",
+    "beneficio": "Aporta un toque de color a tus mejillas.",
+    "imagen": "../assets/productos/producto-20.png",
+    "stock": 1
+  },
+  {
+    "id": 21,
+    "nombre": "Crema facial de leche",
+    "precio": 2.25,
+    "categoria": "Faciales",
+    "beneficio": "Complementa tu rutina de cuidado facial.",
+    "imagen": "../assets/productos/producto-21.png",
+    "stock": 1
+  },
+  {
+    "id": 22,
+    "nombre": "Gel para cejas",
+    "precio": 2.00,
+    "categoria": "Ojos y cejas",
+    "beneficio": "Ayuda a definir tus cejas.",
+    "imagen": "../assets/productos/producto-22.png",
+    "stock": 1
+  },
+  {
+    "id": 23,
+    "nombre": "Lápiz para cejas SAS",
+    "precio": 1.25,
+    "categoria": "Ojos y cejas",
+    "beneficio": "Para dar forma y definición.",
+    "imagen": "../assets/productos/producto-23.png",
+    "stock": 1
+  },
+  {
+    "id": 24,
+    "nombre": "Jabón para cejas",
+    "precio": 1.00,
+    "categoria": "Ojos y cejas",
+    "beneficio": "Ayuda a peinar y fijar las cejas.",
+    "imagen": "../assets/productos/producto-24.png",
+    "stock": 1
+  },
+  {
+    "id": 25,
+    "nombre": "Jabón para cejas",
+    "precio": 1.00,
+    "categoria": "Ojos y cejas",
+    "beneficio": "Un básico para definir tu mirada.",
+    "imagen": "../assets/productos/producto-25.png",
+    "stock": 1
+  },
+  {
+    "id": 26,
+    "nombre": "Delineador de cejas + Gel fijador",
+    "precio": 0.80,
+    "categoria": "Ojos y cejas",
+    "beneficio": "Dos productos para definir tus cejas.",
+    "imagen": "../assets/productos/producto-26.png",
+    "stock": 1
+  },
+  {
+    "id": 27,
+    "nombre": "Rubor en polvo",
+    "precio": 1.50,
+    "categoria": "Faciales",
+    "beneficio": "Aporta color a tus mejillas.",
+    "imagen": "../assets/productos/producto-27.png",
+    "stock": 1
+  },
+  {
+    "id": 28,
+    "nombre": "Rubor Pixi",
+    "precio": 2.00,
+    "categoria": "Faciales",
+    "beneficio": "Un toque de color para tu maquillaje.",
+    "imagen": "../assets/productos/producto-28.png",
+    "stock": 1
+  },
+  {
+    "id": 29,
+    "nombre": "Rubor líquido",
+    "precio": 1.75,
+    "categoria": "Faciales",
+    "beneficio": "Para dar color a tus mejillas.",
+    "imagen": "../assets/productos/producto-29.png",
+    "stock": 1
+  },
+  {
+    "id": 30,
+    "nombre": "Rubor gelatina",
+    "precio": 1.75,
+    "categoria": "Faciales",
+    "beneficio": "Un acabado especial para tu look.",
+    "imagen": "../assets/productos/producto-30.png",
+    "stock": 1
+  },
+  {
+    "id": 31,
+    "nombre": "Blíster de pestañas",
+    "precio": 5.50,
+    "categoria": "Pestañas",
+    "beneficio": "Para destacar tu mirada.",
+    "imagen": "../assets/productos/producto-31.png",
+    "stock": 1
+  },
+  {
+    "id": 32,
+    "nombre": "Combo vitamina C",
+    "precio": 5.50,
+    "categoria": "Faciales",
+    "beneficio": "Una combinación para tu rutina facial.",
+    "imagen": "../assets/productos/producto-32.png",
+    "stock": 1
+  },
+  {
+    "id": 33,
+    "nombre": "Combo Baby Girl",
+    "precio": 7.00,
+    "categoria": "Pestañas",
+    "beneficio": "Una selección especial de belleza.",
+    "imagen": "../assets/productos/producto-33.png",
+    "stock": 1
+  },
+  {
+    "id": 34,
+    "nombre": "Combo Keratin Capilar",
+    "precio": 11.50,
+    "categoria": "Capilares",
+    "beneficio": "Una combinación para el cuidado capilar.",
+    "imagen": "../assets/productos/producto-34.png",
+    "stock": 1
+  }
+]
